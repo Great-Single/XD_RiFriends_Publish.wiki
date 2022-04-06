@@ -1,2 +1,1 @@
-**知识共享协议声明**
-本文参照[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)许可协议进行发布，您可以自由地在任何媒介以任何形式复制、发行本作品，以及修改、转换或以本作品为基础进行创作。但需遵守这些条件：保留原文来源与本人署名、不得用于商业目的，如果您再混合、转换或者基于本作品进行创作，您必须基于[与原先许可协议相同的许可协议](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh#)分发您贡献的作品，您不得使用任何法律术语或者[技术措施](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh#)去限制其他人做许可协议允许的事情。
+**知识共享协议声明：**本文参照 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) 许可协议进行发布，您可以自由地在任何媒介以任何形式复制、发行本作品，以及修改、转换或以本作品为基础进行创作。但需遵守这些条件：保留原文来源与本人署名、不得用于商业目的，如果您再混合、转换或者基于本作品进行创作，您必须基于[与原先许可协议相同的许可协议](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh#)分发您贡献的作品，您不得使用任何法律术语或者[技术措施](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh#)去限制其他人做许可协议允许的事情。
